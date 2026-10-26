@@ -164,7 +164,7 @@ A one-to-one coding interview platform that combines real-time communication, co
 
 ### 🏆 Highlights & Achievements
 
-* 💻 **290+ Problems Solved on LeetCode & GeeksforGeeks** — Strengthening problem-solving skills through consistent practice of Data Structures and Algorithms.
+* 💻 **300+ Problems Solved on LeetCode & GeeksforGeeks** — Strengthening problem-solving skills through consistent practice of Data Structures and Algorithms.
 * 🎯 **CRT Joint Coordinator, GJUS&T** — Helped organize a soft-skills development event for final-year students, collaborating with an 8-member team to coordinate activities across 12 venues for 800+ participants.
 
 
