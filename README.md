@@ -191,7 +191,7 @@ A one-to-one coding interview platform that combines real-time communication, co
 </p>
 
 <p align="center">
- <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=sidd-singh04&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=sidd-singh04&theme=darkhub&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub Trophies"/>
 </p>
 
 ---
